@@ -10,7 +10,7 @@ const BENEFITS = [
 
 export default function FoundingOwner() {
   return (
-    <section id="founding" className={`sec alt ${styles.section}`}>
+    <section id="founding" className="sec alt">
       <div className="wrap">
         <p className="label">2027 Founding Owner Program</p>
         <h2 className="h2">
