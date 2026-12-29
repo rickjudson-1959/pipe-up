@@ -2,9 +2,10 @@ import Link from 'next/link';
 import styles from './FoundingOwner.module.css';
 
 const BENEFITS = [
-  'Full project deployment, from inspector field reports and LEM reconciliation to executive dashboards and project handover.',
-  'Direct onboarding and field-workflow setup with our founding team.',
-  'Priority on tailoring workflows to your spread.',
+  'A paid 90-day pilot on one live project or spread, covering inspector field reports, LEM reconciliation with ticket OCR, and the executive dashboard.',
+  'Project setup and role-based onboarding handled by our founding team.',
+  'A weekly review of flagged variances with your project team.',
+  'The full pilot fee credited to your per-project fee if you sign within 30 days of the pilot ending.',
   'Founding-partner terms locked in exchange for structured feedback and a post-project reference.',
 ];
 
