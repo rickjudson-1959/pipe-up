@@ -41,7 +41,7 @@ export default function Nav() {
 
       <div className={styles.right}>
         <Link href="/#contact" className={styles.cta} onClick={() => setOpen(false)}>
-          Request a demo
+          Apply for a pilot
         </Link>
         <button
           type="button"

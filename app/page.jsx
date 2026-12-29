@@ -11,6 +11,7 @@ import SecurityStandards from '@/components/SecurityStandards';
 import Roles from '@/components/Roles';
 import FieldTools from '@/components/FieldTools';
 import PipelineCalculators from '@/components/PipelineCalculators';
+import FoundingOwner from '@/components/FoundingOwner';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 
@@ -31,6 +32,7 @@ export default function Home() {
         <Roles />
         <FieldTools />
         <PipelineCalculators />
+        <FoundingOwner />
         <Contact />
       </main>
       <Footer />

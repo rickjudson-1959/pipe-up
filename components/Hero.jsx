@@ -21,7 +21,7 @@ export default function Hero() {
           AI-powered platform for every phase of construction oversight.
         </p>
         <div className={styles.actions}>
-          <Link href="#contact" className="btn-primary">Request a demo →</Link>
+          <Link href="#contact" className="btn-primary">Apply for a 2027 Pilot Slot</Link>
           <Link href="#platform" className="btn-ghost">Explore the platform</Link>
           <Link href="/roi" className="btn-ghost">See the ROI math →</Link>
         </div>
