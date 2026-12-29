@@ -17,6 +17,7 @@ export default function Contact() {
   const [form, setForm] = useState({
     firstName: '', lastName: '', email: '',
     company: '', role: '', message: '',
+    buildWindow: '', ownerSponsor: '', oversightHeadache: '',
   });
 
   function handleChange(e) {
@@ -43,20 +44,20 @@ export default function Contact() {
     <section id="contact" className={`sec ${styles.section}`}>
       <div className="wrap">
         <div className={styles.inner}>
-          <p className={`label ${styles.centered}`}>Get in touch</p>
+          <p className={`label ${styles.centered}`}>2027 Founding Owner Program</p>
           <div className={styles.card}>
             {status === 'success' ? (
               <div className={styles.success}>
                 <div className={styles.successIcon}>✓</div>
-                <h3>Request received</h3>
+                <h3>Application received</h3>
                 <p>We&apos;ll be in touch within one business day.</p>
               </div>
             ) : (
               <>
-                <h2 className={styles.cardTitle}>Request a demo</h2>
+                <h2 className={styles.cardTitle}>Apply for a 2027 Pilot Slot</h2>
                 <p className={styles.cardSub}>
-                  Tell us about your project and we&apos;ll reach out within one
-                  business day to walk you through the platform.
+                  Tell us about your project and we&apos;ll review your application
+                  within one business day.
                 </p>
                 <form className={styles.form} onSubmit={handleSubmit}>
                   <div className={styles.row}>
@@ -87,6 +88,18 @@ export default function Contact() {
                     </div>
                   </div>
                   <div className={styles.fg}>
+                    <label htmlFor="buildWindow">Expected build window and approximate spread size</label>
+                    <input id="buildWindow" name="buildWindow" type="text" placeholder="e.g. Q2 2027, 40 km NPS 24" value={form.buildWindow} onChange={handleChange} required />
+                  </div>
+                  <div className={styles.fg}>
+                    <label htmlFor="ownerSponsor">Who is the owner-side sponsor for the project?</label>
+                    <input id="ownerSponsor" name="ownerSponsor" type="text" placeholder="Name and role" value={form.ownerSponsor} onChange={handleChange} required />
+                  </div>
+                  <div className={styles.fg}>
+                    <label htmlFor="oversightHeadache">What was your biggest oversight headache on the last build?</label>
+                    <textarea id="oversightHeadache" name="oversightHeadache" placeholder="Tickets, LEMs, field records, reporting..." value={form.oversightHeadache} onChange={handleChange} rows={3} required />
+                  </div>
+                  <div className={styles.fg}>
                     <label htmlFor="message">Tell us about your project (optional)</label>
                     <textarea id="message" name="message" placeholder="Contract type, project scale, current oversight challenges..." value={form.message} onChange={handleChange} rows={4} />
                   </div>
@@ -97,7 +110,7 @@ export default function Contact() {
                     </p>
                   )}
                   <button type="submit" className={styles.submit} disabled={status === 'submitting'}>
-                    {status === 'submitting' ? 'Sending...' : 'Submit request →'}
+                    {status === 'submitting' ? 'Sending...' : 'Submit application →'}
                   </button>
                 </form>
                 <p className={styles.note}>No spam. No sales calls without permission. We respond within one business day.</p>
