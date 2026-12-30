@@ -106,7 +106,7 @@ export default function Contact() {
                   {status === 'error' && (
                     <p className={styles.error}>
                       Something went wrong — email us at{' '}
-                      <a href="mailto:rjudson@protonmail.com">rjudson@protonmail.com</a>
+                      <a href="mailto:rjudson@pipe-up.ca">rjudson@pipe-up.ca</a>
                     </p>
                   )}
                   <button type="submit" className={styles.submit} disabled={status === 'submitting'}>
