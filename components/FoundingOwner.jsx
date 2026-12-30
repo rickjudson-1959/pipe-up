@@ -2,7 +2,7 @@ import Link from 'next/link';
 import styles from './FoundingOwner.module.css';
 
 const BENEFITS = [
-  'A paid 90-day pilot on one live project or spread, covering inspector field reports, LEM reconciliation with ticket OCR, and the executive dashboard.',
+  'A paid 90-day pilot on one live project or spread for $25,000 CAD flat, covering inspector field reports, LEM reconciliation with ticket OCR, and the executive dashboard.',
   'Project setup and role-based onboarding handled by our founding team.',
   'A weekly review of flagged variances with your project team.',
   'The full pilot fee credited to your per-project fee if you sign within 30 days of the pilot ending.',
@@ -31,6 +31,10 @@ export default function FoundingOwner() {
             </li>
           ))}
         </ul>
+        <p className={styles.price}>
+          Pilot: $25,000 CAD flat, invoiced at kickoff. 100% credited to your
+          per-project fee if you sign within 30 days of the pilot ending.
+        </p>
         <Link href="#contact" className="btn-primary">
           Apply for a 2027 Pilot Slot
         </Link>
