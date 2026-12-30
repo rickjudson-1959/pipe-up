@@ -10,6 +10,7 @@ const LINKS = [
   { href: '/#ai', label: 'AI Features' },
   { href: '/#roles', label: "Who It's For" },
   { href: '/#field', label: 'Field Tools' },
+  { href: '/pilot', label: 'Pilot' },
   { href: '/#contact', label: 'Demo' },
 ];
 

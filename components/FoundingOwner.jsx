@@ -35,9 +35,14 @@ export default function FoundingOwner() {
           Pilot: $25,000 CAD flat, invoiced at kickoff. 100% credited to your
           per-project fee if you sign within 30 days of the pilot ending.
         </p>
-        <Link href="#contact" className="btn-primary">
-          Apply for a 2027 Pilot Slot
-        </Link>
+        <div className={styles.actions}>
+          <Link href="#contact" className="btn-primary">
+            Apply for a 2027 Pilot Slot
+          </Link>
+          <Link href="/pilot" className={styles.offerLink}>
+            See the full pilot offer
+          </Link>
+        </div>
       </div>
     </section>
   );
