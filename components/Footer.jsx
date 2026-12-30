@@ -26,7 +26,7 @@ export default function Footer() {
           Free hydrostatic calculator
         </a>
         <Link href="/#contact">Demo</Link>
-        <a href="mailto:rjudson@protonmail.com">Contact</a>
+        <a href="mailto:rjudson@pipe-up.ca">Contact</a>
         <Link href="/privacy">Privacy</Link>
         <Link href="/terms">Terms</Link>
       </div>
